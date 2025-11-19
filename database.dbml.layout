@@ -1,0 +1,76 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ordesignerObjectsDiagram dslVersion="1.0.0.0" absoluteBounds="0, 0, 11, 8.5" name="database">
+  <DataContextMoniker Name="/databaseDataContext" />
+  <nestedChildShapes>
+    <classShape Id="7c85e970-b3c2-456c-a847-29bf381e6b1b" absoluteBounds="3.25, 0.5, 2, 2.3478011067708326">
+      <DataClassMoniker Name="/databaseDataContext/ChiPhi" />
+      <nestedChildShapes>
+        <elementListCompartment Id="4d16b00e-21a5-4af6-ad39-645d8187b498" absoluteBounds="3.2650000000000006, 0.96, 1.9700000000000002, 1.7878011067708335" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="e1a1a270-2082-4485-ba73-582907c5292c" absoluteBounds="5.75, 0.625, 2, 1.9631982421875">
+      <DataClassMoniker Name="/databaseDataContext/Phong" />
+      <nestedChildShapes>
+        <elementListCompartment Id="8576ec43-6878-4085-9ca3-b2d05906ef76" absoluteBounds="5.7650000000000006, 1.085, 1.9700000000000002, 1.4031982421875" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="4fae5eae-c283-4783-a290-3b07cbefd6cc" absoluteBounds="8.375, 0.625, 2, 1.9631982421875005">
+      <DataClassMoniker Name="/databaseDataContext/DoanhThu" />
+      <nestedChildShapes>
+        <elementListCompartment Id="27058b09-1cde-4937-912c-9c5c2f5ba301" absoluteBounds="8.39, 1.085, 1.9700000000000002, 1.4031982421875" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="9ca090a1-cfe3-4e1b-89db-04b04d6f9cde" absoluteBounds="4.25, 3.25, 2, 2.5401025390625">
+      <DataClassMoniker Name="/databaseDataContext/HopDong" />
+      <nestedChildShapes>
+        <elementListCompartment Id="901c1115-1c39-497b-8eb0-05476a29b10c" absoluteBounds="4.265, 3.71, 1.9700000000000002, 1.9801025390625" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="7fc1142e-5a1c-4d55-9219-d511f131fbca" absoluteBounds="0.5, 0.75, 2, 1.1939925130208335">
+      <DataClassMoniker Name="/databaseDataContext/LoaiChiPhi" />
+      <nestedChildShapes>
+        <elementListCompartment Id="1c270ffa-1ba3-49fe-bc77-2d6c027be515" absoluteBounds="0.515, 1.21, 1.9700000000000002, 0.63399251302083326" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="2b358055-1e44-4347-9216-a15c3feb0139" absoluteBounds="0.5, 3, 2, 2.1554996744791666">
+      <DataClassMoniker Name="/databaseDataContext/NguoiThue" />
+      <nestedChildShapes>
+        <elementListCompartment Id="fb1c3f02-9595-471c-ac97-a663413d716e" absoluteBounds="0.51500000000000012, 3.4600000000000009, 1.9700000000000002, 1.5954996744791665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <associationConnector edgePoints="[(5.75 : 1.60659912109375); (5.25 : 1.60659912109375)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/databaseDataContext/Phong/Phong_ChiPhi" />
+      <nodes>
+        <classShapeMoniker Id="e1a1a270-2082-4485-ba73-582907c5292c" />
+        <classShapeMoniker Id="7c85e970-b3c2-456c-a847-29bf381e6b1b" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(6 : 2.5881982421875); (6 : 3.25)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/databaseDataContext/Phong/Phong_HopDong" />
+      <nodes>
+        <classShapeMoniker Id="e1a1a270-2082-4485-ba73-582907c5292c" />
+        <classShapeMoniker Id="9ca090a1-cfe3-4e1b-89db-04b04d6f9cde" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.5 : 1.34699625651042); (3.25 : 1.34699625651042)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/databaseDataContext/LoaiChiPhi/LoaiChiPhi_ChiPhi" />
+      <nodes>
+        <classShapeMoniker Id="7fc1142e-5a1c-4d55-9219-d511f131fbca" />
+        <classShapeMoniker Id="7c85e970-b3c2-456c-a847-29bf381e6b1b" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.5 : 4.20274983723958); (4.25 : 4.20274983723958)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/databaseDataContext/NguoiThue/NguoiThue_HopDong" />
+      <nodes>
+        <classShapeMoniker Id="2b358055-1e44-4347-9216-a15c3feb0139" />
+        <classShapeMoniker Id="9ca090a1-cfe3-4e1b-89db-04b04d6f9cde" />
+      </nodes>
+    </associationConnector>
+    <classShape Id="5ae69869-a0c2-4330-9ef1-172dbbcd1f20" absoluteBounds="7.5, 2.875, 2, 2.9247054036458331">
+      <DataClassMoniker Name="/databaseDataContext/NguoiDung" />
+      <nestedChildShapes>
+        <elementListCompartment Id="805f503c-ddb1-4ca8-9af6-688d229f5cbd" absoluteBounds="7.5150000000000006, 3.335, 1.9700000000000002, 2.364705403645833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+  </nestedChildShapes>
+</ordesignerObjectsDiagram>

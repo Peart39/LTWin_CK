@@ -1,0 +1,368 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{46C9E102-E606-4A86-A8CA-1142E8C78F69}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>QuanLyPhongTro</RootNamespace>
+    <AssemblyName>QuanLyPhongTro</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.ReportViewer.Common, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1652.0\lib\net40\Microsoft.ReportViewer.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.DataVisualization, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1652.0\lib\net40\Microsoft.ReportViewer.DataVisualization.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.Design, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1652.0\lib\net40\Microsoft.ReportViewer.Design.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.ProcessingObjectModel, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1652.0\lib\net40\Microsoft.ReportViewer.ProcessingObjectModel.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.WinForms, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1652.0\lib\net40\Microsoft.ReportViewer.WinForms.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.SqlServer.Replication, Version=16.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=AMD64">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Program Files\Microsoft SQL Server\160\SDK\Assemblies\Microsoft.SqlServer.Replication.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.SqlServer.Types, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Windows\Microsoft.NET\assembly\GAC_MSIL\Microsoft.SqlServer.Types\v4.0_15.0.0.0__89845dcd8080cc91\Microsoft.SqlServer.Types.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.Linq" />
+    <Reference Include="System.Windows.Forms.DataVisualization" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="ChiPhi.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ChiPhi.Designer.cs">
+      <DependentUpon>ChiPhi.cs</DependentUpon>
+    </Compile>
+    <Compile Include="database.designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>database.dbml</DependentUpon>
+    </Compile>
+    <Compile Include="DKkhachthue.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DKkhachthue.Designer.cs">
+      <DependentUpon>DKkhachthue.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Doanhthu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Doanhthu.Designer.cs">
+      <DependentUpon>Doanhthu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DSPhong.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DSPhong.Designer.cs">
+      <DependentUpon>DSPhong.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DSTV.cs" />
+    <Compile Include="FixHD.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FixHD.Designer.cs">
+      <DependentUpon>FixHD.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormBaoCaoChiPhiThang.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormBaoCaoChiPhiThang.Designer.cs">
+      <DependentUpon>FormBaoCaoChiPhiThang.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormBaoCaoHopDongSapHetHan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormBaoCaoHopDongSapHetHan.Designer.cs">
+      <DependentUpon>FormBaoCaoHopDongSapHetHan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormBaoCaoPhong.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormBaoCaoPhong.Designer.cs">
+      <DependentUpon>FormBaoCaoPhong.cs</DependentUpon>
+    </Compile>
+    <Compile Include="InDSChiPhi.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="InDSChiPhi.Designer.cs">
+      <DependentUpon>InDSChiPhi.cs</DependentUpon>
+    </Compile>
+    <Compile Include="InDSPhong.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="InDSPhong.Designer.cs">
+      <DependentUpon>InDSPhong.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Login.Designer.cs">
+      <DependentUpon>Login.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Main.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Main.Designer.cs">
+      <DependentUpon>Main.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Printer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Printer.Designer.cs">
+      <DependentUpon>Printer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="QLPTDataSet.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>QLPTDataSet.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="QLPTDataSet1.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>QLPTDataSet1.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="QLPTDataSet2.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>QLPTDataSet2.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="QLPTDataSet3.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>QLPTDataSet3.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="QLTaiKhoan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="QLTaiKhoan.Designer.cs">
+      <DependentUpon>QLTaiKhoan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="QlyNg.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="QlyNg.Designer.cs">
+      <DependentUpon>QlyNg.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SendMail.cs" />
+    <Compile Include="SetPhong.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SetPhong.Designer.cs">
+      <DependentUpon>SetPhong.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SettingChiPhi.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SettingChiPhi.Designer.cs">
+      <DependentUpon>SettingChiPhi.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SignUp.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SignUp.Designer.cs">
+      <DependentUpon>SignUp.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Thongtinungdung.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Thongtinungdung.Designer.cs">
+      <DependentUpon>Thongtinungdung.cs</DependentUpon>
+    </Compile>
+    <Compile Include="XacThucTK.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="XacThucTK.Designer.cs">
+      <DependentUpon>XacThucTK.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="ChiPhi.resx">
+      <DependentUpon>ChiPhi.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DKkhachthue.resx">
+      <DependentUpon>DKkhachthue.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Doanhthu.resx">
+      <DependentUpon>Doanhthu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DSPhong.resx">
+      <DependentUpon>DSPhong.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FixHD.resx">
+      <DependentUpon>FixHD.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormBaoCaoChiPhiThang.resx">
+      <DependentUpon>FormBaoCaoChiPhiThang.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormBaoCaoHopDongSapHetHan.resx">
+      <DependentUpon>FormBaoCaoHopDongSapHetHan.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormBaoCaoPhong.resx">
+      <DependentUpon>FormBaoCaoPhong.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="InDSChiPhi.resx">
+      <DependentUpon>InDSChiPhi.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="InDSPhong.resx">
+      <DependentUpon>InDSPhong.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Login.resx">
+      <DependentUpon>Login.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Main.resx">
+      <DependentUpon>Main.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Printer.resx">
+      <DependentUpon>Printer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="QLTaiKhoan.resx">
+      <DependentUpon>QLTaiKhoan.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="QlyNg.resx">
+      <DependentUpon>QlyNg.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInDSChiPhi.rdlc" />
+    <EmbeddedResource Include="ReportInDSPhong.rdlc" />
+    <EmbeddedResource Include="ReportKhach.rdlc" />
+    <EmbeddedResource Include="SetPhong.resx">
+      <DependentUpon>SetPhong.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SettingChiPhi.resx">
+      <DependentUpon>SettingChiPhi.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SignUp.resx">
+      <DependentUpon>SignUp.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Thongtinungdung.resx">
+      <DependentUpon>Thongtinungdung.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="XacThucTK.resx">
+      <DependentUpon>XacThucTK.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="database.dbml">
+      <Generator>MSLinqToSQLGenerator</Generator>
+      <LastGenOutput>database.designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="database.dbml.layout">
+      <DependentUpon>database.dbml</DependentUpon>
+    </None>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <None Include="QLPTDataSet1.xsc">
+      <DependentUpon>QLPTDataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="QLPTDataSet1.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>QLPTDataSet1.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="QLPTDataSet1.xss">
+      <DependentUpon>QLPTDataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="QLPTDataSet2.xsc">
+      <DependentUpon>QLPTDataSet2.xsd</DependentUpon>
+    </None>
+    <None Include="QLPTDataSet2.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>QLPTDataSet2.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="QLPTDataSet2.xss">
+      <DependentUpon>QLPTDataSet2.xsd</DependentUpon>
+    </None>
+    <None Include="QLPTDataSet3.xsc">
+      <DependentUpon>QLPTDataSet3.xsd</DependentUpon>
+    </None>
+    <None Include="QLPTDataSet3.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>QLPTDataSet3.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="QLPTDataSet3.xss">
+      <DependentUpon>QLPTDataSet3.xsd</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="QLPTDataSet.xsc">
+      <DependentUpon>QLPTDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="QLPTDataSet.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>QLPTDataSet.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="QLPTDataSet.xss">
+      <DependentUpon>QLPTDataSet.xsd</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{3259AA49-8AA1-44D3-9025-A0B520596A8C}" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
